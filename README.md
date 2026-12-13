@@ -11,6 +11,18 @@
 
 A Claude Code skill and tiny CLI that keeps every idea you throw out with a status and the place it is tracked. Ask "what ideas are pending?" and get a straight answer.
 
+## See it work
+
+**In a Claude Code session.** Say an idea in your own words and the skill keeps it with a stage and the place it is tracked. Ask "what ideas are pending?" and you get the list.
+
+<p align="center"><img src="docs/img/session.png" alt="A Claude Code session: an idea is saved, then listed as pending" width="100%"></p>
+
+The first time, Claude Code asks you to allow the skill and `python3` (Allow). The ledger is one file, `~/.idea-holder/ideas.json`.
+
+**On the command line.** The same ledger without Claude:
+
+<p align="center"><img src="docs/img/cli.png" alt="The five commands: init, add, set, list, digest" width="100%"></p>
+
 ## Install
 
 ```

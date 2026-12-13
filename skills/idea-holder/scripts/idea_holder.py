@@ -84,6 +84,11 @@ def is_open(x):
     return x["status"] not in CLOSED
 
 
+def cut(text, n):
+    text = str(text)
+    return text if len(text) <= n else text[: n - 1].rstrip() + "…"
+
+
 def due(data, days=3):
     return [x for x in data if is_open(x) and (today() - datetime.date.fromisoformat(x["checked"])).days >= days]
 
@@ -101,7 +106,7 @@ def digest_text(data, days=3):
     counts = ", ".join(f"{k}={sum(1 for x in data if x['status'] == k)}" for k in STATUSES)
     pick = (due(data, days) or openn)[:8]
     lines = [f"Ideas to revisit ({counts})"]
-    lines += [f"#{x['id']}: {x['idea'][:60]} ({x['status']}, since {x['said']})" for x in pick]
+    lines += [f"#{x['id']}: {cut(x['idea'], 90)} ({x['status']}, since {x['said']})" for x in pick]
     return "\n".join(lines)
 
 
@@ -173,12 +178,12 @@ def main(argv=None, out=None):
             p(json.dumps(rows, ensure_ascii=False, indent=1))
         else:
             for x in rows:
-                p(f"#{x['id']:<3}{x['status']:<12}{x['said']} {x['idea'][:70]} | {x['where'][:40]} | next: {x['next'][:50]}")
+                p(f"#{x['id']:<3}{x['status']:<12}{x['said']} {cut(x['idea'], 110)} | {cut(x['where'], 60)} | next: {cut(x['next'], 90)}")
     elif o.cmd == "review":
         d = due(data, o.days)
         for x in d:
             st = ", ".join(f"{r}#{n}={gh_state(r, n)}" for r, n in refs(x["where"]) if "/" in r) if o.check else ""
-            p(f"#{x['id']} {x['status']} (last checked {x['checked']}) {x['idea'][:70]} {st}".rstrip())
+            p(f"#{x['id']} {x['status']} (last checked {x['checked']}) {cut(x['idea'], 110)} {st}".rstrip())
         p(f"{len(d)} due")
     elif o.cmd == "digest":
         text = digest_text(data, o.days)

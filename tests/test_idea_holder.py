@@ -192,3 +192,12 @@ def test_manifests_valid():
     assert plug["name"] == "idea-holder"
     assert not plug["name"].startswith(("claude-", "anthropic-"))
     assert mk["plugins"][0]["name"] == plug["name"] and mk["owner"]["name"]
+
+
+def test_long_idea_is_cut_with_an_ellipsis_and_not_silently(tmp_path):
+    import importlib.util, pathlib
+    spec = importlib.util.spec_from_file_location("ih", pathlib.Path(__file__).resolve().parents[1] / "skills/idea-holder/scripts/idea_holder.py")
+    m = importlib.util.module_from_spec(spec); spec.loader.exec_module(m)
+    assert m.cut("short", 10) == "short"
+    out = m.cut("x" * 200, 20)
+    assert len(out) == 20 and out.endswith("…")
