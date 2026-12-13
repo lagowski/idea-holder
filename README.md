@@ -82,7 +82,7 @@ Non-goals: no database, no server, no task management. Notifications are your co
 
 ## Part of Lagowski Labs
 
-More skills, pipelines and docs at [labs.lagowski.es](https://labs.lagowski.es) (the labs hub lists this repo in its Skills section).
+Read the Idea Holder doc on the hub: [hub.labs.lagowski.es/d/idea-holder](https://hub.labs.lagowski.es/d/idea-holder). More skills, pipelines and docs at [labs.lagowski.es](https://labs.lagowski.es) (the labs hub lists this repo in its Skills section).
 
 ## Develop
 
