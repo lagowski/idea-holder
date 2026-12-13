@@ -1,0 +1,64 @@
+[
+ {
+  "id": 1,
+  "said": "2026-11-21",
+  "idea": "Add dark mode to the notes app",
+  "status": "new",
+  "where": "",
+  "next": "Sketch the color tokens",
+  "checked": "2026-11-21",
+  "notes": []
+ },
+ {
+  "id": 2,
+  "said": "2026-11-22",
+  "idea": "Weekly newsletter from release notes",
+  "status": "in_progress",
+  "where": "acme/newsletter#12",
+  "next": "Review the draft template",
+  "checked": "2026-11-22",
+  "notes": [
+   "2026-11-28: demo note, kicked off with a prototype"
+  ]
+ },
+ {
+  "id": 3,
+  "said": "2026-11-23",
+  "idea": "Migrate the blog to static hosting",
+  "status": "done",
+  "where": "acme/blog#7",
+  "next": "-",
+  "checked": "2026-11-23",
+  "notes": []
+ },
+ {
+  "id": 4,
+  "said": "2026-11-24",
+  "idea": "Voice memo transcription",
+  "status": "parked",
+  "where": "",
+  "next": "Waiting for a cheaper API",
+  "checked": "2026-11-24",
+  "notes": []
+ },
+ {
+  "id": 5,
+  "said": "2026-11-25",
+  "idea": "Sync calendar with a paper planner",
+  "status": "invalid",
+  "where": "",
+  "next": "-",
+  "checked": "2026-11-25",
+  "notes": []
+ },
+ {
+  "id": 6,
+  "said": "2026-11-26",
+  "idea": "Browser extension to save reading lists",
+  "status": "new",
+  "where": "reading-list#3",
+  "next": "Pick a manifest version",
+  "checked": "2026-11-26",
+  "notes": []
+ }
+]

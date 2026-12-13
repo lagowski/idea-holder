@@ -1,0 +1,14 @@
+{
+  "name": "lagowski-labs",
+  "owner": {"name": "Lagowski Labs", "url": "https://labs.lagowski.es"},
+  "metadata": {"description": "Skills from Lagowski Labs", "version": "0.1.0"},
+  "plugins": [
+    {
+      "name": "idea-holder",
+      "source": "./",
+      "description": "Idea ledger with statuses, review and digest.",
+      "category": "skills",
+      "tags": ["ideas", "productivity"]
+    }
+  ]
+}

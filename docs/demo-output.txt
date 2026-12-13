@@ -1,0 +1,15 @@
+$ idea-holder init
+created ~/.idea-holder/ideas.json
+$ idea-holder add "Weekly newsletter from release notes" --where acme/newsletter#12 --next "Review the draft"
+added 1
+$ idea-holder add "Dark mode for the notes app"
+added 2
+$ idea-holder set 1 --status in_progress --note "prototype started"
+ok 1 in_progress
+$ idea-holder list
+#1  in_progress 2026-12-13 Weekly newsletter from release notes | acme/newsletter#12 | next: Review the draft
+#2  new         2026-12-13 Dark mode for the notes app |  | next: 
+$ idea-holder digest
+Ideas to revisit (new=1, in_progress=1, done=0, parked=0, invalid=0)
+#1: Weekly newsletter from release notes (in_progress, since 2026-12-13)
+#2: Dark mode for the notes app (new, since 2026-12-13)

@@ -1,0 +1,10 @@
+{
+  "name": "idea-holder",
+  "displayName": "Idea Holder",
+  "version": "0.1.0",
+  "description": "Keep every idea with its status and where it is tracked, so none gets forgotten.",
+  "author": {"name": "Lagowski Labs", "url": "https://labs.lagowski.es"},
+  "homepage": "https://labs.lagowski.es",
+  "license": "MIT",
+  "keywords": ["ideas", "ledger", "productivity", "skill"]
+}
